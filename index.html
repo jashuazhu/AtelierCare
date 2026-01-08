@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L’Atelier de Santé</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        /* Overrides for Romantic/Pink Theme */
+        :root {
+            --paper: #fff0f5; /* LavenderBlush */
+            --page: #fffbfb;  /* Very subtle pink/white */
+            --ink: #4a2c2a;   /* Warm dark brown text */
+            --muted: #8e6e6e;
+            --accent: #c2185b; /* Dark Pink */
+            --accent-light: #e91e63; /* Pink */
+        }
+
+        body::before {
+            /* Soft pink gradient background */
+            background: radial-gradient(circle at top, rgba(255, 192, 203, 0.4), transparent 70%),
+                        radial-gradient(circle at bottom, rgba(255, 182, 193, 0.2), transparent 60%);
+        }
+
+        /* Art curve font for the specific title */
+        h1.artistic-title {
+            font-family: 'Great Vibes', 'Brush Script MT', cursive;
+            font-size: 4rem;
+            font-weight: normal;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+
+        /* Centered Image Styling */
+        figure {
+            margin: 2rem auto;
+            text-align: center;
+        }
+        
+        figure img {
+            max-width: 30%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(194, 24, 91, 0.15);
+        }
+
+        /* Video container styling */
+        video {
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(194, 24, 91, 0.1);
+            margin-bottom: 2rem;
+        }
+
+        /* Link styling */
+        .app-link {
+            display: inline-block;
+            background-color: var(--paper);
+            border: 1px solid var(--accent);
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+        .app-link:hover {
+            background-color: var(--accent);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="background-overlay"></div>
+    <main class="book-page">
+        <header class="book-header center-text">
+            <h1 class="artistic-title">L’Atelier de Santé</h1>
+            <p class="muted">By Eric Zhu@Groton School</p>
+        </header>
+
+        <section class="card">
+            <video controls width="100%">
+                <source src="Atelier.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <p>As the global population undergoes a significant demographic shift, the "silver economy" and elderly well-being have become central societal priorities. One of the most persistent challenges in geriatric care is <strong>medication adherence</strong>.</p>
+            
+            <p>Clinical studies suggest that nearly 50% of elderly patients do not take their medications as prescribed. The reasons are rarely intentional; they are often rooted in cognitive decline, the complexity of managing multiple prescriptions (polypharmacy), and the sheer clinical coldness of modern medical apps.</p>
+            
+            <p>Most current solutions are utilitarian—gray, loud, and intimidating. They remind the elderly that they are "patients" rather than people.</p>
+            
+            <p>There is a desperate need for a system that bridges the gap between <strong>functional reliability</strong> (ensuring the pill is taken) and <strong>emotional comfort</strong> (ensuring the user feels cared for).</p>
+            
+            <p><strong>L’Atelier de Santé</strong> was born from this gap, utilizing AI to transform a rigid medical schedule into a soft, manageable, and even beautiful part of daily life.</p>
+        </section>
+
+        <section class="card">
+            <h2>The Technology</h2>
+            <p><strong>L’Atelier de Santé</strong> is more than a scheduler; it is an attempt to put the "care" back into healthcare. By using a romantic, intuitive interface and leveraging direct <strong>IP-to-IP communication</strong> to a smart ring, we create a reliable, private, and beautiful ecosystem for our elders.</p>
+            
+            <p>The solution includes the clinic end controller APP and a smart ring.</p>
+
+            <figure>
+                <img src="Scheduler.png" alt="Controller APP Interface">
+                <figcaption>Figure 1. Controller APP</figcaption>
+            </figure>
+
+            <figure>
+                <img src="Ring.png" alt="Smart Ring Device">
+                <figcaption>Figure 2. Smart ring with IP</figcaption>
+            </figure>
+
+            <div class="center-text">
+                <a href="https://ateliermed.netlify.app/" class="app-link" target="_blank">Click here to launch the live APP</a>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Potential Social Impact: Beyond the Pill</h2>
+            <p>The impact of this application extends beyond the individual to the family unit and the healthcare system at large.</p>
+            
+            <ul>
+                <li><strong>Restoring Autonomy:</strong> By providing a reliable "digital companion" through a wearable device, we reduce the constant need for "nagging" from family members, preserving the dignity of the elderly.</li>
+                <li><strong>Peace of Mind for Caregivers:</strong> Remote monitoring through the TCP/IP alert system allows children and caregivers to know—without being physically present—that the notification reached the device.</li>
+                <li><strong>Reducing Emergency Admissions:</strong> Non-adherence is a leading cause of hospital readmission. By stabilizing medication routines, we contribute to a lower burden on public health infrastructure.</li>
+                <li><strong>Humanizing Technology:</strong> By using a "Romantic" design language, we lower the "technophobia" often associated with elderly users, making them more likely to engage with the technology.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Future Improvements</h2>
+            <p>While the current version operates as a robust local-network simulator, the roadmap for L’Atelier de Santé includes ambitious technological leaps:</p>
+            
+            <ul>
+                <li><strong>Global Connectivity (Cloud Integration):</strong> Transitioning from local TCP/IP to a secure MQTT cloud broker, allowing a daughter in Paris to send medicine alerts to her father in London.</li>
+                <li><strong>Vitals Integration:</strong> Connecting the wearable to heart rate and blood oxygen sensors. If a dose is missed and vitals spike, the AI could automatically alert emergency contacts.</li>
+                <li><strong>Computer Vision (The "Dressing" Integration):</strong> Integrating your initial vision of the <strong>AI Dressing Model</strong>. This would allow the elderly to "see" themselves in different outfits for the day, pairing the medication routine with the joyful act of getting dressed and feeling confident.</li>
+                <li><strong>Voice-Activated AI Companion:</strong> Replacing text guidelines with a soft, familiar voice that can answer questions like, <em>"Why am I taking this blue pill today?"</em></li>
+            </ul>
+        </section>
+
+        <figure>
+            <embed src="L_Atelier_de_Santé_Reimagining_Elder_Care.pdf" type="application/pdf" width="100%" height="600px">
+            <figcaption>Presentation Report</figcaption>
+        </figure>
+    </main>
+</body>
+</html>
